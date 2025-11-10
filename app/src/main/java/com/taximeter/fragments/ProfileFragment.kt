@@ -30,9 +30,9 @@ class ProfileFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         // Get data from arguments
-        val driverName = arguments?.getString("DRIVER_NAME") ?: "KARIMA"
-        val driverAge = arguments?.getInt("DRIVER_AGE") ?: 33
-        val driverLicense = arguments?.getString("DRIVER_LICENSE") ?: "Permis A"
+        val driverName = arguments?.getString("DRIVER_NAME") ?: "AYMEN"
+        val driverAge = arguments?.getInt("DRIVER_AGE") ?: 24
+        val driverLicense = arguments?.getString("DRIVER_LICENSE") ?: "Permis B"
 
         // Display data
         binding.tvDriverName.text = "Name: $driverName"

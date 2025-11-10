@@ -306,9 +306,9 @@ class MainActivity : AppCompatActivity(), NavigationView.OnNavigationItemSelecte
                 R.id.nav_settings -> loadFragment(SettingsFragment())
                 R.id.nav_profile -> {
                     val profileFragment = ProfileFragment.newInstance(
-                        name = "KARIMA",
-                        age = 33,
-                        license = "Permis A"
+                        name = "AYMEN",
+                        age = 24,
+                        license = "Permis B"
                     )
                     loadFragment(profileFragment)
                 }
@@ -354,8 +354,13 @@ class MainActivity : AppCompatActivity(), NavigationView.OnNavigationItemSelecte
         return try {
             val distanceKm = totalDistance / 1000.0
             val minutes = getElapsedMinutes()
+
+            // Round DOWN to complete minutes only (not fractional)
+            val completeMinutes = kotlin.math.floor(minutes).toInt()
+
             val distanceFare = distanceKm * FARE_PER_KM
-            val timeFare = minutes * FARE_PER_MINUTE
+            val timeFare = completeMinutes * FARE_PER_MINUTE
+
             BASE_FARE + distanceFare + timeFare
         } catch (e: Exception) {
             android.util.Log.e(TAG, "Error calculating fare: ${e.message}")

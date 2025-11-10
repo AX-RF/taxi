@@ -38,12 +38,12 @@ class TaxiRepository(private val context: Context) {
         return listOf(
             User(
                 id = "driver1",
-                username = "karima",
+                username = "aymen",
                 password = "1234",
                 userType = UserType.DRIVER,
                 profile = UserProfile(
-                    name = "ALAMI",
-                    firstName = "Karima",
+                    name = "ZAGNOUNI",
+                    firstName = "Aymen",
                     age = 35,
                     licenseType = "Permis A",
                     phone = "+212 6 12 34 56 78"

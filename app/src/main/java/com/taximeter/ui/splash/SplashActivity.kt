@@ -6,7 +6,7 @@ import android.os.Handler
 import android.os.Looper
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.ViewModelProvider
-import com.taximeter.app.MainActivity
+import com.taximeter.ui.main.MainActivity
 import com.taximeter.app.databinding.ActivitySplashBinding
 import com.taximeter.app.ui.auth.LoginActivity
 import com.taximeter.app.viewmodels.AuthViewModel
@@ -25,9 +25,9 @@ class SplashActivity : AppCompatActivity() {
         Handler(Looper.getMainLooper()).postDelayed({
             val currentUser = viewModel.getCurrentUser()
             val intent = if (currentUser != null) {
-                Intent(this, MainActivity::class.java)
+                Intent(this, MainActivity::class.java)   // Logged in → Main
             } else {
-                Intent(this, LoginActivity::class.java)
+                Intent(this, LoginActivity::class.java)  // Not logged in → Login
             }
             startActivity(intent)
             finish()

@@ -55,7 +55,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
-                        android:text="KARIMA"
+                        android:text="Aymen"
                         android:textColor="@color/white"
                         android:textSize="24sp"
                         android:textStyle="bold" />
@@ -65,7 +65,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="35 ans"
+                        android:text="24 ans"
                         android:textColor="@color/light_gray"
                         android:textSize="16sp" />
 
@@ -74,7 +74,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="Permis A"
+                        android:text="Permis B"
                         android:textColor="@color/light_gray"
                         android:textSize="16sp" />
 
